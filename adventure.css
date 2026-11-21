@@ -38,8 +38,9 @@ button{font-weight:600}.topbar{height:82px;border-bottom-color:#b7c6e529}.brand-
 .map-shell[data-world="primordial"] .map-forest{fill:#39705e}
 .map-shell[data-world="alien"] .map-forest{fill:#4f5c88}
 .map-shell[data-world="alien"] .map-cloud{fill:#c2a5df;opacity:.27}
-@media(max-width:1100px){.world-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.world-card:last-child{grid-column:1/-1}}
-@media(max-width:650px){.world-nav{grid-template-columns:1fr}.world-card:last-child{grid-column:auto}}
+@media(min-width:1101px){.world-card[data-world="9"]{grid-column:1/-1}}
+@media(max-width:1100px){.world-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.world-nav{grid-template-columns:1fr}}
 
 .badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .world-card[data-world="5"]{background:linear-gradient(130deg,#285d70,#153c4a)}
@@ -72,3 +73,11 @@ button{font-weight:600}.topbar{height:82px;border-bottom-color:#b7c6e529}.brand-
 .map-shell[data-world="surrealism"] .map-river{stroke:#a7d3d3}
 .map-shell[data-world="surrealism"] .map-sun{fill:#f7d29d;stroke:#dec2b2;stroke-width:8}
 .map-shell[data-world="surrealism"] .map-heading-icon{border-radius:50% 50% 44% 44%;box-shadow:0 0 18px #e9d4af44}
+
+/* Ukiyo-e route map: indigo washes, washi and vermilion pigments. */
+.world-card[data-world="9"]{background:linear-gradient(130deg,#34536c,#493544)}
+.map-shell[data-world="ukiyoe"]{--sky-top:#4c6e89;--sky-bottom:#ebcea6;--far:#9ea4a5;--mid:#648c86;--near:#367272;--ground:#294e5a;--accent:#ffd391}
+.map-shell[data-world="ukiyoe"] .map-landmarks{fill:#dd9b75}
+.map-shell[data-world="ukiyoe"] .map-forest{fill:#48756c}
+.map-shell[data-world="ukiyoe"] .map-river{stroke:#b0d5ce}
+.map-shell[data-world="ukiyoe"] .map-sun{fill:#efb48f;stroke:#edc6a1;stroke-width:5}

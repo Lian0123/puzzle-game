@@ -11,6 +11,13 @@ def write_json(path, value):
     temporary.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     temporary.replace(path)
 
+revisions=(
+    (901,'2026-11-21-ukiyoe-expansion'),
+    (801,'2026-10-27-surrealist-expansion'),
+    (701,'2026-10-27-cubist-expansion'),
+    (1,'2026-10-24-detailed-art'),
+)
+
 level=int(sys.argv[1])
 source=Path(sys.argv[2])
 with (root/'tools/.art-record.lock').open('w') as lock:
@@ -26,7 +33,7 @@ with (root/'tools/.art-record.lock').open('w') as lock:
     manifestpath=root/'assets/level-art-manifest.json'
     manifest=json.loads(manifestpath.read_text())
     entry={k:job[k] for k in ('level','title','subtitle','file','prompt')}
-    entry.update(tool='built-in image_gen',source=str(source),revision=('2026-10-27-surrealist-expansion' if level>=801 else '2026-10-27-cubist-expansion' if level>=701 else '2026-10-24-detailed-art'))
+    entry.update(tool='built-in image_gen',source=str(source),revision=next(label for minimum,label in revisions if level>=minimum))
     manifest=[item for item in manifest if item['level']!=level]+[entry]
     manifest.sort(key=lambda item:item['level'])
     write_json(manifestpath,manifest)
