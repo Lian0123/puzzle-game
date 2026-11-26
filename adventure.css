@@ -38,7 +38,7 @@ button{font-weight:600}.topbar{height:82px;border-bottom-color:#b7c6e529}.brand-
 .map-shell[data-world="primordial"] .map-forest{fill:#39705e}
 .map-shell[data-world="alien"] .map-forest{fill:#4f5c88}
 .map-shell[data-world="alien"] .map-cloud{fill:#c2a5df;opacity:.27}
-@media(min-width:1101px){.world-card[data-world="9"]{grid-column:1/-1}}
+@media(min-width:1101px){.world-card[data-world="10"]{grid-column:span 2}}
 @media(max-width:1100px){.world-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.world-nav{grid-template-columns:1fr}}
 
@@ -81,3 +81,28 @@ button{font-weight:600}.topbar{height:82px;border-bottom-color:#b7c6e529}.brand-
 .map-shell[data-world="ukiyoe"] .map-forest{fill:#48756c}
 .map-shell[data-world="ukiyoe"] .map-river{stroke:#b0d5ce}
 .map-shell[data-world="ukiyoe"] .map-sun{fill:#efb48f;stroke:#edc6a1;stroke-width:5}
+
+/* Parchment route map: warm vellum, sepia ink and mineral pigments. */
+.world-card[data-world="10"]{background:linear-gradient(130deg,#59402c,#513039)}
+.map-shell[data-world="parchment"]{
+  --sky-top:#b59261;
+  --sky-bottom:#e8c991;
+  --far:#ab8a68;
+  --mid:#85836a;
+  --near:#636651;
+  --ground:#494934;
+  --accent:#ffdf9f;
+  background:linear-gradient(155deg,#523b2c,#302332 75%);
+  border-color:#cfa470;
+  box-shadow:0 18px 0 #211822,0 30px 65px #0008,inset 0 0 0 5px #775141;
+}
+.map-shell[data-world="parchment"] .world-map{border-color:#e6c693}
+.map-shell[data-world="parchment"] .map-landmarks{fill:#ad6d48;stroke:#603d30;stroke-width:2}
+.map-shell[data-world="parchment"] .map-forest{fill:#4d5944}
+.map-shell[data-world="parchment"] .map-river{stroke:#719797}
+.map-shell[data-world="parchment"] .map-sun{fill:#e7b66f;stroke:#976040;stroke-width:4}
+.map-shell[data-world="parchment"] .map-heading-icon{
+  border-radius:30% 30% 52% 52%;
+  background:radial-gradient(circle at 35% 25%,#8d503c,#542e30 72%);
+  color:#ffe1a0;
+}

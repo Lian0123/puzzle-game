@@ -8580,5 +8580,1575 @@
     "tool": "built-in image_gen",
     "source": "/Users/lianyongli/.codex/generated_images/01a1fc8d-20fb-7193-9dc6-7819c519bd5a/exec-bd768615-cf98-4d6e-bcf3-96ccf6cb73a7.png",
     "revision": "2026-11-21-ukiyoe-expansion"
+  },
+  {
+    "level": 1001,
+    "title": "晨鐘城門",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1001.jpg",
+    "prompt": "Square edge-to-edge original medieval European landscape illustration for a 6×6 jigsaw puzzle. Ink engraving and opaque gouache on warm mottled aged vellum, like an illuminated medieval manuscript landscape with a restrained floral marginal flourish close to the corners. Fine sepia linework, richly detailed tactile forms and well separated muted mineral pigments (lapis, madder, verdigris, ochre). Distribute distinct shapes and small detail through the whole square, including sky and foreground. Varied organic composition with a clear hero subject. No lettering, large blank fields, people in close-up, watermark or logos. Scene: Gate of a walled Flemish town at dawn, wet cobbles, teal canal and rusty stepped rooftops",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-5c7bef40-b652-418c-9b9e-631247c3328c.png",
+    "revision": "2026-11-26-parchment-expansion"
+  },
+  {
+    "level": 1002,
+    "title": "階屋水巷",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1002.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Bruges canal viewed from a low bridge, brick crow-stepped gables, peach reflections and green shutters. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      3,
+      3,
+      359,
+      359
+    ]
+  },
+  {
+    "level": 1003,
+    "title": "鵝卵石花市",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1003.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Flower market in a horseshoe square, yellow and carmine awnings, patterned cobbles. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      365,
+      3,
+      721,
+      359
+    ]
+  },
+  {
+    "level": 1004,
+    "title": "煙囪裁縫街",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1004.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Snowy hill lane of narrow half-timbered houses and projecting carved balconies, curls of pale smoke. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      727,
+      3,
+      1083,
+      359
+    ]
+  },
+  {
+    "level": 1005,
+    "title": "銅鐘廣場",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1005.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: High view over a town square encircling a freestanding copper-roofed belfry, burgundy roofs. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1089,
+      3,
+      1445,
+      359
+    ]
+  },
+  {
+    "level": 1006,
+    "title": "雨後拱廊",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1006.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Long wet limestone arcade, late sun slanting through columns, indigo puddles and amber windows. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      3,
+      365,
+      359,
+      721
+    ]
+  },
+  {
+    "level": 1007,
+    "title": "葡萄藤酒坊",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1007.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Vine-draped stone winery courtyard with pressed grape baskets, plum roofs and olive trees. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      365,
+      365,
+      721,
+      721
+    ]
+  },
+  {
+    "level": 1008,
+    "title": "石渠洗衣埠",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1008.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Angled steps to a canal washhouse, bright linen on lines, red shutters and ducklings. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      727,
+      365,
+      1083,
+      721
+    ]
+  },
+  {
+    "level": 1009,
+    "title": "櫸樹議事廳",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1009.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Gothic town hall with clock gable and tracery, amber beech branches in foreground, quiet slate square. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1089,
+      365,
+      1445,
+      721
+    ]
+  },
+  {
+    "level": 1010,
+    "title": "風向雞屋脊",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1010.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Overlapping terracotta roofscape viewed at rooftop height, brass rooster weathervanes and swifts. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      3,
+      727,
+      359,
+      1083
+    ]
+  },
+  {
+    "level": 1011,
+    "title": "靛藍染坊",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1011.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Indigo dyeworks on a stream with cloth stretched over timber frames and an old waterwheel. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-2565dddd-28af-4af8-8483-16e46b8a9058.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      365,
+      727,
+      721,
+      1083
+    ]
+  },
+  {
+    "level": 1012,
+    "title": "雨燕磚塔",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1012.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Tall brick watchtower behind riverside cottages, flock of swifts against storm gold and cobalt skies. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      414,
+      414
+    ]
+  },
+  {
+    "level": 1013,
+    "title": "滿籃穀倉",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1013.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Town granary on raised stone arches, carts piled with grain against ochre and olive façades. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      4,
+      832,
+      414
+    ]
+  },
+  {
+    "level": 1014,
+    "title": "燈火鞋匠巷",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1014.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Narrow winding blue-hour cobbler lane, glowing windows under jettied timber upper floors. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      4,
+      1250,
+      414
+    ]
+  },
+  {
+    "level": 1015,
+    "title": "紅瓦渡橋",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1015.jpg",
+    "prompt": "Folio panel 4, row 2 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Fortified covered bridge with red roof over a fast jade river, clustered old town on one bank. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      422,
+      414,
+      832
+    ]
+  },
+  {
+    "level": 1016,
+    "title": "石井蘋果市",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1016.jpg",
+    "prompt": "Folio panel 5, row 2 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Circular town well amid orchard fruit stalls, ruby apples, creamy stone half-timbered houses. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      422,
+      832,
+      832
+    ]
+  },
+  {
+    "level": 1017,
+    "title": "銀鐘雪街",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1017.jpg",
+    "prompt": "Folio panel 6, row 2 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Bell tower beyond a snowy town lane, berry hedges, flashing blue-grey snow shadows and amber light. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      422,
+      1250,
+      832
+    ]
+  },
+  {
+    "level": 1018,
+    "title": "拱門書販",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1018.jpg",
+    "prompt": "Folio panel 7, row 3 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Secondhand bookstalls under a stone archway, scattered bound folios without visible lettering, rust and indigo. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      840,
+      414,
+      1250
+    ]
+  },
+  {
+    "level": 1019,
+    "title": "夕照棧橋",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1019.jpg",
+    "prompt": "Folio panel 8, row 3 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Sunset over a plank footbridge and canal-side warehouses, ochre and copper reflections. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      840,
+      832,
+      1250
+    ]
+  },
+  {
+    "level": 1020,
+    "title": "滿月防波牆",
+    "subtitle": "石城晨鐘 · 羊皮紙歐風",
+    "file": "landscape-1020.jpg",
+    "prompt": "Folio panel 9, row 3 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Moonlit medieval city walls beside a river, indigo water, russet torchlight and little ivory sailing boats. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-96126125-b3fe-4053-aaf9-55084a8f6b24.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      840,
+      1250,
+      1250
+    ]
+  },
+  {
+    "level": 1021,
+    "title": "玫瑰修院",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1021.jpg",
+    "prompt": "Square edge-to-edge original medieval European landscape illustration for a 6×6 jigsaw puzzle. Ink engraving and opaque gouache on warm mottled aged vellum, like an illuminated medieval manuscript landscape with a restrained floral marginal flourish close to the corners. Fine sepia linework, richly detailed tactile forms and well separated muted mineral pigments (lapis, madder, verdigris, ochre). Distribute distinct shapes and small detail through the whole square, including sky and foreground. Varied organic composition with a clear hero subject. No lettering, large blank fields, people in close-up, watermark or logos. Scene: Abbey cloister seen from the herb garden, stone Gothic arches and red rose trellises, a gold sundial",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-71cfe1e8-b854-4def-a222-0b11a8fbb130.png",
+    "revision": "2026-11-26-parchment-expansion"
+  },
+  {
+    "level": 1022,
+    "title": "日晷香草圃",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1022.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Top-down view of a geometric monastery physic garden, copper sundial, sage, thyme and white gravel. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      358,
+      358
+    ]
+  },
+  {
+    "level": 1023,
+    "title": "靛彩抄經室",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1023.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Scribe's airy vaulted studio, desks with blank folded vellum, indigo pigment bowls and mullioned windows. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      4,
+      720,
+      358
+    ]
+  },
+  {
+    "level": 1024,
+    "title": "蜂箱果園",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1024.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Monastery orchard in bloom with straw beehives and blue irises against a terracotta cloister wall. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      4,
+      1082,
+      358
+    ]
+  },
+  {
+    "level": 1025,
+    "title": "晨霧小禮拜堂",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1025.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Isolated stone chapel on a low hill in dawn mist, red poppies and walled orchards in foreground. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      4,
+      1444,
+      358
+    ]
+  },
+  {
+    "level": 1026,
+    "title": "修院蓄水池",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1026.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Stone cistern in an enclosed abbey garden, mirrored arches, aquamarine water and water lilies. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      366,
+      358,
+      720
+    ]
+  },
+  {
+    "level": 1027,
+    "title": "藥草曬廊",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1027.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: An herb drying loggia with bundles of sage and lavender strung along carved timber beams, window onto vineyards. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      366,
+      720,
+      720
+    ]
+  },
+  {
+    "level": 1028,
+    "title": "青苔鐘井",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1028.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Ancient deep circular well in an abbey courtyard, mossy stone, fern fronds and a slate bell turret. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      366,
+      1082,
+      720
+    ]
+  },
+  {
+    "level": 1029,
+    "title": "彩窗月影",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1029.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Nighttime cloister facing tall amber and ultramarine stained-glass windows with reflections across flagstones. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      366,
+      1444,
+      720
+    ]
+  },
+  {
+    "level": 1030,
+    "title": "橄欖坡道",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1030.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Winding pilgrim footpath draped in olive trees above an Italian hillside monastery and peach valley. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      728,
+      358,
+      1082
+    ]
+  },
+  {
+    "level": 1031,
+    "title": "石榴園牆",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1031.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Stone monastery garden wall framing a distant bell tower, ripe red pomegranates and scattered blossoms. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-9138896e-8f84-43a7-a372-34093d0a4088.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      728,
+      720,
+      1082
+    ]
+  },
+  {
+    "level": 1032,
+    "title": "花泉迴廊",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1032.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Octagonal Gothic fountain ringed by a richly carved cloister, peach and lapis flowers, splashing water. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      414,
+      414
+    ]
+  },
+  {
+    "level": 1033,
+    "title": "雪庭冬青",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1033.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Winter abbey close with an evergreen holly hedge and cardinal-red berries, carved stone arcades in snow. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      4,
+      832,
+      414
+    ]
+  },
+  {
+    "level": 1034,
+    "title": "金箔藏書閣",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1034.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Tall vaulted medieval library, floor-to-ceiling manuscript shelves, pale gold shafts of light and dark teal beams. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      4,
+      1250,
+      414
+    ]
+  },
+  {
+    "level": 1035,
+    "title": "白鴿鐘庭",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1035.jpg",
+    "prompt": "Folio panel 4, row 2 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Abbey bell courtyard and a flock of white pigeons in flight, ochre brick and russet vine. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      422,
+      414,
+      832
+    ]
+  },
+  {
+    "level": 1036,
+    "title": "百合石階",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1036.jpg",
+    "prompt": "Folio panel 5, row 2 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Stone stairs overgrown with white lilies leading up to a chapel apse, dark cypress and malachite moss. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      422,
+      832,
+      832
+    ]
+  },
+  {
+    "level": 1037,
+    "title": "夕霧葡萄坡",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1037.jpg",
+    "prompt": "Folio panel 6, row 2 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Grape terraces seen from monastery vineyard gate, purplish sunset mist and cypress silhouettes. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      422,
+      1250,
+      832
+    ]
+  },
+  {
+    "level": 1038,
+    "title": "藤蔓門扉",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1038.jpg",
+    "prompt": "Folio panel 7, row 3 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Abandoned little abbey entryway wrapped in vivid autumn ivy, distinctive iron hinges and pale carvings. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      840,
+      414,
+      1250
+    ]
+  },
+  {
+    "level": 1039,
+    "title": "山泉水磨坊",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1039.jpg",
+    "prompt": "Folio panel 8, row 3 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Monastic watermill in a deep shaded ravine, splashing wheel, ochre masonry and hazel trees. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      840,
+      832,
+      1250
+    ]
+  },
+  {
+    "level": 1040,
+    "title": "繁星隱修院",
+    "subtitle": "花窗修院 · 羊皮紙歐風",
+    "file": "landscape-1040.jpg",
+    "prompt": "Folio panel 9, row 3 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Remote abbey under brilliant stars in orchard country, indigo slopes and rows of tiny golden lanterns. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-c7411bce-f85e-4fb7-9ea2-09ba8c223230.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      840,
+      1250,
+      1250
+    ]
+  },
+  {
+    "level": 1041,
+    "title": "高嶺朝聖橋",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1041.jpg",
+    "prompt": "Square edge-to-edge original medieval European landscape illustration for a 6×6 jigsaw puzzle. Ink engraving and opaque gouache on warm mottled aged vellum, like an illuminated medieval manuscript landscape with a restrained floral marginal flourish close to the corners. Fine sepia linework, richly detailed tactile forms and well separated muted mineral pigments (lapis, madder, verdigris, ochre). Distribute distinct shapes and small detail through the whole square, including sky and foreground. Varied organic composition with a clear hero subject. No lettering, large blank fields, people in close-up, watermark or logos. Scene: High alpine pass above a deep blue tarn, a stone pilgrim bridge below craggy mountains, green meadows and copper light",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-8c72a66e-c5fa-4b49-a039-1eb329f1a858.png",
+    "revision": "2026-11-26-parchment-expansion"
+  },
+  {
+    "level": 1042,
+    "title": "三岔石路標",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1042.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Three branching grassy roads and unlettered standing stones on a windblown high moor, saffron heather. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      358,
+      358
+    ]
+  },
+  {
+    "level": 1043,
+    "title": "寒松驛舍",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1043.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Medieval roadside inn below a stand of black pines, light snow, flame-colored doors and smoky chimney. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      4,
+      720,
+      358
+    ]
+  },
+  {
+    "level": 1044,
+    "title": "山隘吊橋",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1044.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: A rope and wood bridge spans a narrow forested gorge above rushing turquoise rapids and pale rocks. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      4,
+      1082,
+      358
+    ]
+  },
+  {
+    "level": 1045,
+    "title": "藍冰鐘峰",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1045.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: High ridge overlooking blue glacial ice and a tiny octagonal bell shelter, gold morning alpenglow. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      4,
+      1444,
+      358
+    ]
+  },
+  {
+    "level": 1046,
+    "title": "金雀花古道",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1046.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Yellow broom flowers bank a stone Roman road climbing into a distant saddle, mauve ridges. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      366,
+      358,
+      720
+    ]
+  },
+  {
+    "level": 1047,
+    "title": "雲垂瞭望臺",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1047.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Round ruined watchtower on a steep escarpment with cloud spilling over the pass and ruby shrubs. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      366,
+      720,
+      720
+    ]
+  },
+  {
+    "level": 1048,
+    "title": "銀瀑牧人徑",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1048.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: A white waterfall splits a limestone cliff, narrow shepherd trail and green terrace, tiny sheep to show scale. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      366,
+      1082,
+      720
+    ]
+  },
+  {
+    "level": 1049,
+    "title": "紅楓鞍部",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1049.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: A wide mountain saddle dotted with carmine autumn maples, a path and a little roadside stone shrine. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      366,
+      1444,
+      720
+    ]
+  },
+  {
+    "level": 1050,
+    "title": "石楠遠嶺",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1050.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Heather-covered upland with purple blooms and stacked stone walls, shepherd hut beyond an ochre hillside. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      728,
+      358,
+      1082
+    ]
+  },
+  {
+    "level": 1051,
+    "title": "羊鈴岩谷",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1051.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Rocky alpine valley with a sheep flock and larch trees, winding jade brook, limestone skyline. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-626f6330-dfa1-45af-b57a-55b100311a3b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      728,
+      720,
+      1082
+    ]
+  },
+  {
+    "level": 1052,
+    "title": "晚霞關堡",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1052.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Grey medieval fortress guarding a mountain pass, intense vermilion afterglow, rocky switchbacks. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      414,
+      414
+    ]
+  },
+  {
+    "level": 1053,
+    "title": "落石古拱",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1053.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Semi-ruined stone arch spanning an ancient trail, avalanche of boulders, green turf, distant snow ridge. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      4,
+      832,
+      414
+    ]
+  },
+  {
+    "level": 1054,
+    "title": "靛湖獨槳",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1054.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Lone rowboat on a high mountain lake, feathery larches, blue-black reflected cliffs and copper reeds. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      4,
+      1250,
+      414
+    ]
+  },
+  {
+    "level": 1055,
+    "title": "白楊驛道",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1055.jpg",
+    "prompt": "Folio panel 4, row 2 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Medieval trade road through an avenue of white poplars, yellow leaves and a small wagon near the horizon. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      422,
+      414,
+      832
+    ]
+  },
+  {
+    "level": 1056,
+    "title": "冰河界碑",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1056.jpg",
+    "prompt": "Folio panel 5, row 2 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Glacial river crossing with large carved geometric but unlettered stone boundary markers, frosty mint and amber. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      422,
+      832,
+      832
+    ]
+  },
+  {
+    "level": 1057,
+    "title": "春泥鹽路",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1057.jpg",
+    "prompt": "Folio panel 6, row 2 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Muddy medieval salt road rising through mossy foothills, wagon tracks and flowering cherry hedges. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      422,
+      1250,
+      832
+    ]
+  },
+  {
+    "level": 1058,
+    "title": "雲海山舍",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1058.jpg",
+    "prompt": "Folio panel 7, row 3 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Aurora-colored dawn above an isolated steep-roofed alpine hospice, layered clouds and foreground gentians. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      840,
+      414,
+      1250
+    ]
+  },
+  {
+    "level": 1059,
+    "title": "崖邊巡風塔",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1059.jpg",
+    "prompt": "Folio panel 8, row 3 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Slender watch tower on a precarious grassy spur, steep folded hills, birds wheeling low and pale gold grass. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      840,
+      832,
+      1250
+    ]
+  },
+  {
+    "level": 1060,
+    "title": "群峰星羅",
+    "subtitle": "群峰朝聖路 · 羊皮紙歐風",
+    "file": "landscape-1060.jpg",
+    "prompt": "Folio panel 9, row 3 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Constellations of bright stars over a ringing curve of rugged mountain peaks and zigzagging torchlit trail. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-1d05ac0f-7a4f-4028-824d-35e0814c144b.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      840,
+      1250,
+      1250
+    ]
+  },
+  {
+    "level": 1061,
+    "title": "潮門石堤",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1061.jpg",
+    "prompt": "Square edge-to-edge original medieval European landscape illustration for a 6×6 jigsaw puzzle. Ink engraving and opaque gouache on warm mottled aged vellum, like an illuminated medieval manuscript landscape with a restrained floral marginal flourish close to the corners. Fine sepia linework, richly detailed tactile forms and well separated muted mineral pigments (lapis, madder, verdigris, ochre). Distribute distinct shapes and small detail through the whole square, including sky and foreground. Varied organic composition with a clear hero subject. No lettering, large blank fields, people in close-up, watermark or logos. Scene: Adriatic harbor at dawn, a stone breakwater curves toward a green beacon tower, terracotta sails and fishing nets",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-b81c5b97-3f35-4632-82c7-ef1459019689.png",
+    "revision": "2026-11-26-parchment-expansion"
+  },
+  {
+    "level": 1062,
+    "title": "赤帆市集",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1062.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Red sails of vessels moored at a crowded medieval wharf, baskets, copper-green warehouse roofs and cobbles. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      358,
+      358
+    ]
+  },
+  {
+    "level": 1063,
+    "title": "鹽田白埂",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1063.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Geometric salt evaporation ponds with shining white ridges, a small windmill and peach sky. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      4,
+      720,
+      358
+    ]
+  },
+  {
+    "level": 1064,
+    "title": "螺旋海梯",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1064.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Spiral stair carved into a rocky maritime bluff, cobalt water and an old stone chapel on the summit. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      4,
+      1082,
+      358
+    ]
+  },
+  {
+    "level": 1065,
+    "title": "碧礁巡船",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1065.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: A medieval lateen sailing ship navigating emerald reefs below steep patchwork orchards, rust-orange pennant. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      4,
+      1444,
+      358
+    ]
+  },
+  {
+    "level": 1066,
+    "title": "雙塔潮門",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1066.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Twin crenellated port towers framing a channel with a chain boom and small sailboats, blue water streaked with gold. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      366,
+      358,
+      720
+    ]
+  },
+  {
+    "level": 1067,
+    "title": "南風船匠棚",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1067.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Timber beach shipyard, a ribbed carvel hull propped on skids, ochre tools and green surf. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      366,
+      720,
+      720
+    ]
+  },
+  {
+    "level": 1068,
+    "title": "琥珀漁網灣",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1068.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Quiet fishing cove from the rocky foreshore, amber nets hung to dry, chalk cottages against indigo trees. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      366,
+      1082,
+      720
+    ]
+  },
+  {
+    "level": 1069,
+    "title": "海霧鐘塔",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1069.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Tall port belfry showing through ocean fog, dark hulls and ivory sails, tiny vermilion roofs. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      366,
+      1444,
+      720
+    ]
+  },
+  {
+    "level": 1070,
+    "title": "瑪瑙礫灘",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1070.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Tide rolls in over multicolored agate-colored shingle, ruined circular signal fort and sea buckthorn above. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      728,
+      358,
+      1082
+    ]
+  },
+  {
+    "level": 1071,
+    "title": "桂冠海崖",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1071.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Sea cliff crowned by laurel trees and a covered stone lookout, jade water and flying ivory gulls. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fb59e793-1a43-47ee-8977-a387f080a6d6.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      728,
+      720,
+      1082
+    ]
+  },
+  {
+    "level": 1072,
+    "title": "雨燕帆港",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1072.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Sweeping basin of a small port with ivory lateen sails, swirling swifts and vermilion roofs after rain. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      414,
+      414
+    ]
+  },
+  {
+    "level": 1073,
+    "title": "石獅碼頭",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1073.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Quayside with a weathered carved stone lion at the stair, gold barrels, scalloped sails and lapis sea. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      4,
+      832,
+      414
+    ]
+  },
+  {
+    "level": 1074,
+    "title": "暮潮桅林",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1074.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Layered silhouettes of a dense forest of medieval rigging at dusk, terracotta warehouses and violet reflections. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      4,
+      1250,
+      414
+    ]
+  },
+  {
+    "level": 1075,
+    "title": "珊瑚日落岬",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1075.jpg",
+    "prompt": "Folio panel 4, row 2 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Medieval stone lighthouse on a long headland during coral sunset, three distinct small coves and black pines. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      422,
+      414,
+      832
+    ]
+  },
+  {
+    "level": 1076,
+    "title": "銀鯡魚市",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1076.jpg",
+    "prompt": "Folio panel 5, row 2 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Herring stalls on the medieval harbor steps, silver fish, turquoise baskets and ochre patterned flags. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      422,
+      832,
+      832
+    ]
+  },
+  {
+    "level": 1077,
+    "title": "海門礁橋",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1077.jpg",
+    "prompt": "Folio panel 6, row 2 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Stone arched bridge connecting two small islands guarding a harbor mouth, waves breaking below. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      422,
+      1250,
+      832
+    ]
+  },
+  {
+    "level": 1078,
+    "title": "珍珠月埠",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1078.jpg",
+    "prompt": "Folio panel 7, row 3 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Low moon over a medieval stone pier and dark fishing boats, pearl-white foam, purple shadows and amber windows. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      840,
+      414,
+      1250
+    ]
+  },
+  {
+    "level": 1079,
+    "title": "海雨紅石堡",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1079.jpg",
+    "prompt": "Folio panel 8, row 3 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: A broad reddish coastal fort viewed through slanting rain and rolling waves, small emerald beacons. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      840,
+      832,
+      1250
+    ]
+  },
+  {
+    "level": 1080,
+    "title": "群帆歸航",
+    "subtitle": "潮門港灣 · 羊皮紙歐風",
+    "file": "landscape-1080.jpg",
+    "prompt": "Folio panel 9, row 3 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Flotilla returning toward a sheltered old harbor under gold sky, distinct pale blue, russet and white patterned sails. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6b6a0f0f-e14d-4c43-8634-a1abae78eb4a.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      840,
+      1250,
+      1250
+    ]
+  },
+  {
+    "level": 1081,
+    "title": "金紋王都",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1081.jpg",
+    "prompt": "Square edge-to-edge original medieval European landscape illustration for a 6×6 jigsaw puzzle. Ink engraving and opaque gouache on warm mottled aged vellum, like an illuminated medieval manuscript landscape with a restrained floral marginal flourish close to the corners. Fine sepia linework, richly detailed tactile forms and well separated muted mineral pigments (lapis, madder, verdigris, ochre). Distribute distinct shapes and small detail through the whole square, including sky and foreground. Varied organic composition with a clear hero subject. No lettering, large blank fields, people in close-up, watermark or logos. Scene: Royal city on a river in evening light, Gothic spires and a gold-trimmed gate, peacock-blue rooftops, vermilion pennants",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-0f2900e6-a254-44d1-8a13-8b91dba06150.png",
+    "revision": "2026-11-26-parchment-expansion"
+  },
+  {
+    "level": 1082,
+    "title": "孔雀石宮牆",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1082.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Fortified palace exterior with a malachite-roofed gatehouse, layered carved stone and deep blue banners. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      358,
+      358
+    ]
+  },
+  {
+    "level": 1083,
+    "title": "狹河金拱",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1083.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Stone triple-arch bridge climbing across a narrow river toward a royal district, gold sun and maroon rooftops. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      4,
+      720,
+      358
+    ]
+  },
+  {
+    "level": 1084,
+    "title": "銀葉苑囿",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1084.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: A palace deer park with silvery birches, stone pavilion, distant courtly towers and red foliage. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      4,
+      1082,
+      358
+    ]
+  },
+  {
+    "level": 1085,
+    "title": "紋章長廊",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1085.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Palace gallery of open Gothic arches with geometric heraldic banners, blue and gold floor tiles and red gardens. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      4,
+      1444,
+      358
+    ]
+  },
+  {
+    "level": 1086,
+    "title": "琉璃聖殿",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1086.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: A Gothic cathedral viewed across old stone roofs, vivid rose windows and weathered copper-blue spires. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      366,
+      358,
+      720
+    ]
+  },
+  {
+    "level": 1087,
+    "title": "御池白羽",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1087.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: White swans in a formal palace pond, reflected lattice towers and gold reeds, orange orchard trees. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      366,
+      720,
+      720
+    ]
+  },
+  {
+    "level": 1088,
+    "title": "旗海馬場",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1088.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Palatial tournament grounds with brightly patterned awnings and flags, tilt rail and arena from a balcony. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      728,
+      366,
+      1082,
+      720
+    ]
+  },
+  {
+    "level": 1089,
+    "title": "金頂鐘室",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1089.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Upward view among overlapping tiled roofs toward a gold-rimmed clock tower, clouds and scattered birds. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      1090,
+      366,
+      1444,
+      720
+    ]
+  },
+  {
+    "level": 1090,
+    "title": "石柱橘園",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1090.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Enclosed orchard with ripe oranges and an elegant columned loggia, turquoise pools and pink tiles. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      728,
+      358,
+      1082
+    ]
+  },
+  {
+    "level": 1091,
+    "title": "銅門暮色",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1091.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Standalone medieval European landscape on aged vellum: Close angled view of an elaborate copper palace door and flanking turrets, dusk light and carved tracery. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cbfb7a48-cab9-42d6-adae-633c2de82b16.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      366,
+      728,
+      720,
+      1082
+    ]
+  },
+  {
+    "level": 1092,
+    "title": "仙鶴石庭",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1092.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Carved fountain with bronze crane statues in a medieval royal court, iris flowers and warm gold tiles. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      4,
+      414,
+      414
+    ]
+  },
+  {
+    "level": 1093,
+    "title": "琥珀回音廳",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1093.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Palatial Gothic hall viewed into a vaulted bay with illuminated chandeliers and distinctive vermilion tapestries. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      4,
+      832,
+      414
+    ]
+  },
+  {
+    "level": 1094,
+    "title": "銀霜庭園",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1094.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Formal royal garden under frost with a dark green hedge maze, mauve trees and an ornamental brick tower. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      4,
+      1250,
+      414
+    ]
+  },
+  {
+    "level": 1095,
+    "title": "天琴觀星臺",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1095.jpg",
+    "prompt": "Folio panel 4, row 2 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Palace rooftop observatory with brass armillary sphere and stars above a blue-black city and warm windows. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      422,
+      414,
+      832
+    ]
+  },
+  {
+    "level": 1096,
+    "title": "酒紅屋頂海",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1096.jpg",
+    "prompt": "Folio panel 5, row 2 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: High wide view of a dense maze of wine-red roofs, cupolas, lantern alleys and a pale stone river bend. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      422,
+      832,
+      832
+    ]
+  },
+  {
+    "level": 1097,
+    "title": "鎏金馬車道",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1097.jpg",
+    "prompt": "Folio panel 6, row 2 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Curving carriage road descending from a royal inner gate past cypress trees and patterned flower beds. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      422,
+      1250,
+      832
+    ]
+  },
+  {
+    "level": 1098,
+    "title": "靛夜王城",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1098.jpg",
+    "prompt": "Folio panel 7, row 3 column 1 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Moonlit royal citadel on a steep hill, dark lapis ramparts, clusters of bright window lights and river reflections. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      4,
+      840,
+      414,
+      1250
+    ]
+  },
+  {
+    "level": 1099,
+    "title": "曙色皇冠塔",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1099.jpg",
+    "prompt": "Folio panel 8, row 3 column 2 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Gracious tall royal tower with gilded crown-like finial above soft green gables, swallows and sunrise. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      422,
+      840,
+      832,
+      1250
+    ]
+  },
+  {
+    "level": 1100,
+    "title": "萬窗黎明",
+    "subtitle": "金紋王都 · 羊皮紙歐風",
+    "file": "landscape-1100.jpg",
+    "prompt": "Folio panel 9, row 3 column 3 in a 3×3 grid. Standalone medieval European landscape on aged vellum: Grand wide finale of a terraced Gothic royal capital at sunrise, towers and many tiny illuminated windows, cloud shadows rippling over rich riverside gardens. Use opaque gouache, finely hatched sepia ink, and rich muted mineral pigments. Distribute distinct landscape details through the whole square. Use no text, panel outlines, margins, or watermarks.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-18cd2836-8603-4efd-a004-f75627b96296.png",
+    "revision": "2026-11-26-parchment-expansion",
+    "sourceCrop": [
+      840,
+      840,
+      1250,
+      1250
+    ]
   }
 ]
