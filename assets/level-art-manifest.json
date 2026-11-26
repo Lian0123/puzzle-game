@@ -10150,5 +10150,1605 @@
       1250,
       1250
     ]
+  },
+  {
+    "level": 1101,
+    "title": "晨光平交道",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1101.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: front view of a commuter rail crossing surrounded by little houses, amber dawn cutting long fence shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1102,
+    "title": "紫陽花坡街",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1102.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: steep residential stairs lined with blue hydrangeas, morning sun patches falling through power cables, bay far below. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1103,
+    "title": "巷口紅郵筒",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1103.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: curving narrow shopping lane, red Japanese mailbox and bicycles below a single bright wall, slate-blue shade. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1104,
+    "title": "蒸氣麵包房",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1104.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: small neighborhood bakery from the sidewalk, golden window light through steam, trays and teal siding, hazy early morning. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1105,
+    "title": "天窗商店街",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1105.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: pedestrian shopping arcade with a tall glass roof, beams of bright warm sun cutting through cobalt shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1106,
+    "title": "柿紅薄暮牆",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1106.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: striking persimmon-red dusk light on the wall of a corner house, striped awning, blue parked bicycles and dark plant silhouettes. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1107,
+    "title": "銀杏通學路",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1107.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: long perspective of a school approach from behind the low railing, luminous yellow ginkgo leaves and cool shadow. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1108,
+    "title": "河畔飲料機",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1108.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: quiet morning at the canal's edge, red vending machine among flowers, sun glinting off water and tiled roofs. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1109,
+    "title": "屋頂白襯衫",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1109.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: rooftop houses and a rack of white washing glowing in the sun, rich indigo shadows and wisps of rising clouds. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1110,
+    "title": "早班巴士亭",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1110.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: morning bus arriving at a small local road shelter under maple trees, pale-gold glare and navy shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-ce3085ad-447d-4d6e-a148-445ca4a7634b.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1111,
+    "title": "竹影豆腐店",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1111.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: old local tofu shop with cream noren curtain and cast bamboo shadows sweeping over concrete, sunlight and cool blue. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1112,
+    "title": "斑馬線光斑",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1112.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: high oblique view over a very small intersection, crisp white crossing, school bags on tiny distant figures, tree shade. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1113,
+    "title": "晴空修車棚",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1113.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: small bicycle workshop with a deep shaded interior, lucent orange bicycles outside, tall midday clouds beyond roof. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1114,
+    "title": "午後楓糖巷",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1114.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: an ochre-and-red downtown backstreet at late afternoon, long shadow from overhead pedestrian stairs, bright orange maples. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1115,
+    "title": "神社石階下",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1115.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: stone steps to a small urban shrine, vermilion torii, jade foliage and colorful nearby apartment façades in dramatic sunlight. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1116,
+    "title": "山嵐自販角",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1116.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: blue-hour cul de sac at the foot of a wooded hill, turquoise vending machine, one orange street light and rain-dark trees. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1117,
+    "title": "鑄鐵水門街",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1117.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: cast-iron vintage pedestrian bridge over a channel between suburban houses, sharp morning rays and jade water. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1118,
+    "title": "藍影社區球場",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1118.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: small outdoor basketball court among apartments and green fences, sharply angled evening light under dark blue shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1119,
+    "title": "沿坡晚餐燈",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1119.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: twilight hillside of staggered homes, orange dining lights across an alley, peach sky with high purple clouds. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1120,
+    "title": "一番街末班車",
+    "subtitle": "晨光街巷 · 動漫光影都市",
+    "file": "landscape-1120.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: quiet neighborhood street facing an approaching tram beneath peach-to-blue dusk, small shop windows and overhead wires. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-def2420c-0f11-41db-8940-968b9b62be71.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1121,
+    "title": "高架列車之光",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1121.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: low angle under an elevated commuter train in a modern Japanese junction, strong golden backlight and intense blue shade. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1122,
+    "title": "琥珀轉乘梯",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1122.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: dramatic sun shafts through train station glass across crossed escalators, amber and slate, small distant commuters. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1123,
+    "title": "雪國候車窗",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1123.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: snowy local station platform with a lit waiting shelter, red train and jagged mountains under a royal-blue sky. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1124,
+    "title": "十二月電纜",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1124.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: streetcar intersection with cable network silhouetted against magenta December sunset and glass building reflections. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1125,
+    "title": "雨幕月臺燈",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1125.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: Japanese train platform during heavy downpour, amber lamps and a deep blue corridor, wet yellow tactile pavers. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1126,
+    "title": "引橋貨列",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1126.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: freight train beside a tall green river bridge, overhead highway shadows and sunset spilling under the girders. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1127,
+    "title": "藍鐵單軌橋",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1127.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: monorail curved high above a steep city road, bright sun hitting its blue beams, traffic and planter boxes below. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1128,
+    "title": "夕照電車庫",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1128.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: depot with three differently colored trams, brutal diagonal golden beams and long dark shadows under metal trusses. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1129,
+    "title": "海風月臺",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1129.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: open seaside rail platform above a fishing village, sharp turquoise sea light and pale windswept clouds. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1130,
+    "title": "幹道天橋影",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1130.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: view from the top of a pedestrian bridge over a wide boulevard, intermittent amber light and cool building shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-92184860-f330-46b1-acee-e7eb93084619.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1131,
+    "title": "薄霧吊車線",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1131.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: long street threaded with power lines and tram tracks, turquoise predawn fog and amber headlamps. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1132,
+    "title": "玻璃大站穹頂",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1132.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: enormous train station atrium with a pale glass roof, light fanning across upper balconies and reflected blue floor. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1133,
+    "title": "平臺邊的綠列車",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1133.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: green commuter train stopped on an outdoor narrow platform with lush urban foliage and striped twilight shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1134,
+    "title": "地底磁磚路",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1134.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: subway entrance down steep teal tiled stairs, yellow exterior sun spills past bright red handrails. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1135,
+    "title": "架橋剪影城",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1135.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: two elevated rail bridges at different heights above pitched roofs, red-orange sky in a gap, huge shadow planes. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1136,
+    "title": "海峽夕軌",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1136.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: small train seen at long distance rounding a bank of coastal terraced houses, luminous late-sunset sea and violet embankment. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1137,
+    "title": "斜照月臺鐘",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1137.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: enlarged platform clock from a low wide viewpoint, late golden light, cobalt girders and distinct red painted columns. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1138,
+    "title": "高空雨站",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1138.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: elevated station with a long rain-slick glass enclosure, cyan city flashes and amber benches reflected on the floor. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1139,
+    "title": "鐵路暗渠",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1139.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: narrow bike path alongside a rail tunnel and small open channel, two amber lamps and bright green moss. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1140,
+    "title": "雙線拂曉",
+    "subtitle": "列車光廊 · 動漫光影都市",
+    "file": "landscape-1140.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: high railway junction diverging into two tracks under dawn, parallel rusty steel glints and silhouettes of office towers. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-cd8296ac-c394-4960-8471-cc668191cfcd.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1141,
+    "title": "雨光十字街",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1141.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: shining night intersection seen from pavement level in heavy rainfall, cyan and crimson light spilling on asphalt. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1142,
+    "title": "靛藍雨傘攤",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1142.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: street umbrella stall beneath a viaduct after a cloudburst, red and aqua fabric, rich reflections and hard side light. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1143,
+    "title": "藥房玻璃雨線",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1143.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: rain-smeared glass storefront at blue hour behind overflowing pots, bright mint light and pale purple pavement. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1144,
+    "title": "映虹自動門",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1144.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: neighborhood convenience-store glass doors at night, luminous abstract color lightboxes and an oil-slick puddle. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1145,
+    "title": "電玩街紫電",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1145.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: Japanese arcade district under an intense brief violet lightning flash, wet pavement and deep blue overhangs. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1146,
+    "title": "逆風單車巷",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1146.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: side alley under slanting rain, tipped bicycle and orange vent light, isolated cobalt reflections. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1147,
+    "title": "雨後河埠",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1147.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: river steps just after a rainstorm, magenta sunset and bright river port lights reflected on green water. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1148,
+    "title": "暗紅湯屋檐",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1148.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: quiet public bathhouse entrance under an illuminated red lantern, pale blue walls and dark pools of rain. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1149,
+    "title": "翠燈水族店",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1149.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: tiny tropical fish shop spilling green aquarium light across a rainy alley, warm orange window spots and dark rain chains. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1150,
+    "title": "屋檐潮聲",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1150.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: slanted view down shadowy covered arcade, copper gutters spilling rain, bright yellow gaps and purple shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-01ec1cde-a5bf-4612-9366-fa7a7aab7d7a.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1151,
+    "title": "巷尾藍消防栓",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1151.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: ultramarine hydrant close by a lit brick street corner, red metal sculpture and gold light beyond the corner. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1152,
+    "title": "映紫三角窗",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1152.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: dramatic angular glass façade of a tiny late-night café, purple reflections and an amber espresso bar. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1153,
+    "title": "地下道粉霓虹",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1153.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: urban underpass with long horizontal fuchsia fixtures, alternating strips of rain-slick floor and cobalt shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1154,
+    "title": "潮濕小劇場",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1154.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: small independent cinema exterior with abstract illuminated rectangles around its rain-wet entry, gold, lime and burgundy. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1155,
+    "title": "銀雨公車尾",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1155.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: rear view of red-and-white bus curving away uphill under moonlit rain, long scarlet light reflections and snow-white line markings. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1156,
+    "title": "深夜投幣洗衣店",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1156.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: all-night laundromat viewed from outside, bright lavender-white washing machine circles and orange glow along drenched pavement. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1157,
+    "title": "冰藍雨棚廣場",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1157.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: rainy small open plaza with geometric aluminum shelters, ice-blue rain and golden warm food carts. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1158,
+    "title": "煙雨河橋",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1158.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: hazy urban bridge with clustered cyan and red reflected lamps, bright headlights approaching through rain and low blue skyline. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1159,
+    "title": "濡光天井",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1159.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: narrow double-height alley courtyard of bright green and red lights with glass canopy patterned by rain, low puddle angle. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1160,
+    "title": "回晴光柱",
+    "subtitle": "雨夜霓虹 · 動漫光影都市",
+    "file": "landscape-1160.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: post-storm street with a single bright shaft of sunset between blue-purple towers, red light reflected in fresh standing water. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-48c6379f-715d-4412-add5-2e9c6e052b4d.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1161,
+    "title": "天際玻璃城",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1161.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: high glass terrace overlooking huge towers, dazzling afternoon sun and strong crisp navy-blue silhouettes. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1162,
+    "title": "雲端空中庭",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1162.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: high-rise rooftop garden with lush orange flowers framing glass office spires, intense directional daylight. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1163,
+    "title": "夕陽電梯井",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1163.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: transparent external elevator shaft catching brilliant sunset, thick girders and extreme diagonal shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1164,
+    "title": "城市球場藍時",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1164.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: dense rooftop futsal court at blue hour, burnished stadium lamps, blue chainlink and many amber windows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1165,
+    "title": "冷光商務街",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1165.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: sleek alley between sharply modern office towers, cold aqua glass reflections and slender spill of yellow sunset. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1166,
+    "title": "屋脊橙雲帶",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1166.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: rooftop view of rooftop water towers and antennas beneath heavy tangerine clouds and deep plum shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1167,
+    "title": "空橋鏡面",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1167.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: long covered skybridge connecting two buildings, sun glittering on glass and sapphire patterns over the floor. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1168,
+    "title": "暖燈觀景環",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1168.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: round public observatory floor with golden rail lighting, glass walls framing a cobalt and maroon night panorama. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1169,
+    "title": "靜風水塔",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1169.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: industrial roof with a small dark blue water tower, amber sunrise on railings, distant towers beyond sheets of pale fog. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1170,
+    "title": "斜光直井街",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1170.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: steep downward view between towers into a compact street, a clean jagged band of sunlight cutting through cool building faces. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-93e3a194-1f86-43df-af9b-5376453df14f.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1171,
+    "title": "薄荷玻璃塔",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1171.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: extra-tall mint glass skyscraper half in shadow above terraced plazas, strong gold reflected light and dark green planters. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1172,
+    "title": "星降屋頂梯",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1172.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: rooftop fire stair silhouetted against brilliant stellar midnight, pink-purple light spilling from a nearby tower. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1173,
+    "title": "暮雲廣播塔",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1173.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: tall abstract urban broadcast tower viewed from apartment balconies, late pink clouds, cobalt horizon and orange windows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1174,
+    "title": "立體公園金橋",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1174.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: multi-tiered urban elevated park with dramatic sun-lit gold walkways and hanging greenery under blue glass towers. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1175,
+    "title": "雷雲停機坪",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1175.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: empty rooftop helipad, black-green thunder clouds broken by bright gold sunburst, electric orange landing marks. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1176,
+    "title": "廊架光穹",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1176.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: sunny roof deck beneath curved pale slats, extraordinary deep shadows and lapis sky between neighboring glass buildings. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1177,
+    "title": "夜色雙塔巷",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1177.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: twin towers rising over a low street full of warm windows, deep magenta reflected in the dark violet skyline. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1178,
+    "title": "水晶廣場落日",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1178.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: glassy sculpture and shallow angular reflecting pool on an urban rooftop terrace, intensely amber sun flare and blue shade. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1179,
+    "title": "折線高樓街",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1179.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: zigzag sequence of tall geometric buildings forming a steep perspective, crisp splits of light and shade at early sunrise. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1180,
+    "title": "星網屋頂城",
+    "subtitle": "玻璃天際 · 動漫光影都市",
+    "file": "landscape-1180.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: night skyline viewed from a sloped roof, multiple light-colored transmission masts and reflected indigo and orange stars. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-fea4c322-5494-4541-9821-ab509e17caec.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1181,
+    "title": "港區金色早班",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1181.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: morning footbridge over Japanese harbor warehouses, deep blue shadows and clear bright yellow cranes. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1182,
+    "title": "赤霞紅磚庫",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1182.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: two old waterside red brick warehouses along a curved walk, vivid sunset and slightly rough jade water. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1183,
+    "title": "藍波擋岸牆",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1183.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: urban seawall above powerful turquoise waves, long slanted crane shadows and bright sea foam. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1184,
+    "title": "海風公寓窗",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1184.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: row of Japanese coastal apartment buildings glimpsed from a lower street between green hydrangeas, brilliant sea-side reflections. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1185,
+    "title": "碼頭月光蝶",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1185.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: quiet night pier, cyan marine lamps and saturated purple sky with distant lit ferry and scattered winged insects. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1186,
+    "title": "鋼纜日出橋",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1186.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: cable-stayed bridge from a low angle as bold warm light breaks above blue city and river. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1187,
+    "title": "輪渡港口玻璃",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1187.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: glazed ferry terminal and long swept dock lines at evening, amber ferry lights contrasted with sea-blue shadows. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1188,
+    "title": "南碼頭號誌",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1188.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: industrial quay with a contrasting scarlet marine signal and bright cobalt cranes, dramatic summer cloud shadow. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1189,
+    "title": "映海市場棚",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1189.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: fish-market building under broad navy awnings, warm glitter on wet pavement, blue water and pale sunrise. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1190,
+    "title": "河口銀船影",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1190.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: sleek white ferry crossing a city river at night, sparkling silver and cyan reflections, dark warehouses. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-6f758a53-82d8-48d9-ad03-a8e353408bca.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
+  },
+  {
+    "level": 1191,
+    "title": "岸燈綠堤路",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1191.jpg",
+    "prompt": "Folio panel 1, row 1 column 1 in a 4×3 grid. Scene: grassy riverbank evening path with little verdigris lights and an orange canal lock beneath apartment towers. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      5,
+      357,
+      357
+    ]
+  },
+  {
+    "level": 1192,
+    "title": "跨海橋雨終",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1192.jpg",
+    "prompt": "Folio panel 2, row 1 column 2 in a 4×3 grid. Scene: view across piers after a thunderstorm, clouds part to expose the broad bridge above bright golden water. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      5,
+      719,
+      357
+    ]
+  },
+  {
+    "level": 1193,
+    "title": "碼頭無人咖啡座",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1193.jpg",
+    "prompt": "Folio panel 3, row 1 column 3 in a 4×3 grid. Scene: small harbor cafe terrace with empty wooden chairs and shade sail, peach sunset and light rippling from the bay. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      5,
+      1081,
+      357
+    ]
+  },
+  {
+    "level": 1194,
+    "title": "暮潮風輪岸",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1194.jpg",
+    "prompt": "Folio panel 4, row 1 column 4 in a 4×3 grid. Scene: wind turbines near a blue harbor, lilac dusk and a streak of orange over brightly lit shipping sheds. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      5,
+      1443,
+      357
+    ]
+  },
+  {
+    "level": 1195,
+    "title": "夜航塔燈",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1195.jpg",
+    "prompt": "Folio panel 5, row 2 column 1 in a 4×3 grid. Scene: beacon tower at end of a harbor breakwater, bright magenta city bands and crisp little amber ripples. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      367,
+      357,
+      719
+    ]
+  },
+  {
+    "level": 1196,
+    "title": "鹹風道口",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1196.jpg",
+    "prompt": "Folio panel 6, row 2 column 2 in a 4×3 grid. Scene: striped city crossing at harbor edge with long cargo train traveling past, highlights on cherry red and blue steel. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      367,
+      719,
+      719
+    ]
+  },
+  {
+    "level": 1197,
+    "title": "避風巷落霞",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1197.jpg",
+    "prompt": "Folio panel 7, row 2 column 3 in a 4×3 grid. Scene: tight uphill coastal lane out of the wind, shimmering orange and blue water far below framed by tiled rooftops. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      729,
+      367,
+      1081,
+      719
+    ]
+  },
+  {
+    "level": 1198,
+    "title": "星灣月輪",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1198.jpg",
+    "prompt": "Folio panel 8, row 2 column 4 in a 4×3 grid. Scene: enormous Ferris wheel on a Japanese city harbor at night, rich gold and magenta pods reflected on dark water. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      1091,
+      367,
+      1443,
+      719
+    ]
+  },
+  {
+    "level": 1199,
+    "title": "船塢盛夏雷雨",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1199.jpg",
+    "prompt": "Folio panel 9, row 3 column 1 in a 4×3 grid. Scene: unexpected storm over a shipyard, dazzling light on a half-assembled vessel, bright turquoise cranes and dramatic charcoal clouds. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      5,
+      729,
+      357,
+      1081
+    ]
+  },
+  {
+    "level": 1200,
+    "title": "萬盞潮汐",
+    "subtitle": "港灣長明 · 動漫光影都市",
+    "file": "landscape-1200.jpg",
+    "prompt": "Folio panel 10, row 3 column 2 in a 4×3 grid. Scene: grand finale, entire Japanese bay city at first light, sweeping bridge between harbor skyline and warehouse clusters, early lamplight reflected below intense amber-indigo horizon. Contemporary original Japanese anime background art: extremely crisp angular cast shadows, dark saturated cobalt shadows and very bright sculpted highlights, layered painterly environmental details, precise architecture with strong perspective, richly colored cinematic lighting and sharp readable shapes. Original Japanese urban locations with everyday street detail. Vary lighting colors and camera framing from panel to panel. Full composition to the edges of each individual square for a 6×6 puzzle. No recognizable IP or characters, no captions, letters, logos or watermarks, no comic bubbles.",
+    "tool": "built-in image_gen",
+    "source": "/Users/lianyongli/.codex/generated_images/01a2183a-1ceb-7f12-af1a-95c232d2b35a/exec-eed9f639-a309-46d2-aba9-00db0dd80c82.png",
+    "revision": "2026-11-26-anime-city-expansion",
+    "sourceCrop": [
+      367,
+      729,
+      719,
+      1081
+    ]
   }
 ]

@@ -84,16 +84,16 @@ test('expansion preserves legacy daily sessions and validates the new daily pool
   assert.equal(S.recordWin(state,{mode:'daily',index:(legacy.current+1)%140,size:4,stars:3,date:today},today),0);
   assert.equal(state.balance,200);
 });
-test('stages 301 through 1100 persist in all difficulties while stage 1101 is rejected',()=>{
-  for(let current=300;current<1100;current++)for(const size of [4,5,6]){
+test('stages 301 through 1200 persist in all difficulties while stage 1201 is rejected',()=>{
+  for(let current=300;current<1200;current++)for(const size of [4,5,6]){
     const raw={current,size,pieces:S.makePuzzle(size,current),moves:3,seconds:30,hints:2};
-    assert.equal(S.normalizeSession(raw,1100).current,current);
+    assert.equal(S.normalizeSession(raw,1200).current,current);
   }
-  assert.equal(S.normalizeSession({current:1100,size:4,pieces:S.makePuzzle(4,1),moves:0,seconds:0,hints:2},1100),null);
+  assert.equal(S.normalizeSession({current:1200,size:4,pieces:S.makePuzzle(4,1),moves:0,seconds:0,hints:2},1200),null);
 });
-test('legacy daily pools remain valid after the 1100-level expansion',()=>{
-  for(const pool of [140,300,500,600,700,800,900,1000]){
+test('legacy daily pools remain valid after the 1200-level expansion',()=>{
+  for(const pool of [140,300,500,600,700,800,900,1000,1100]){
     const legacy={current:S.dailyIndex(today,pool),dailyPool:pool,size:4,pieces:S.makePuzzle(4,1),moves:4,seconds:40,hints:1,mode:'daily',date:today};
-    const restored=S.normalizeSession(legacy,1100);assert.ok(restored);assert.equal(restored.dailyPool,pool);assert.deepEqual(restored.pieces,legacy.pieces);
+    const restored=S.normalizeSession(legacy,1200);assert.ok(restored);assert.equal(restored.dailyPool,pool);assert.deepEqual(restored.pieces,legacy.pieces);
   }
 });
