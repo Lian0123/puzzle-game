@@ -143,3 +143,33 @@ button{font-weight:600}.topbar{height:82px;border-bottom-color:#b7c6e529}.brand-
   background:linear-gradient(145deg,#4c648d,#3a305e 65%);
   color:#fff1c7;
 }
+
+/* Fantasy map: deep violet shadows, cool horizon light and amber highlights. */
+.world-card[data-world="12"]{grid-column:1/-1;background:linear-gradient(130deg,#295b5e,#493968 70%,#67495c)}
+.map-shell[data-world="anime-fantasy"]{
+  --sky-top:#3e5b7a;
+  --sky-bottom:#d1ba97;
+  --far:#a59eaa;
+  --mid:#708994;
+  --near:#466573;
+  --ground:#2b435e;
+  --accent:#ffe4a6;
+  background:linear-gradient(150deg,#344a59,#292443 72%);
+  border-color:#a5add2;
+  box-shadow:0 18px 0 #1a1931,0 30px 65px #0008,inset 0 0 0 5px #636586;
+}
+.map-shell[data-theme="sunlit-grove"]{--sky-top:#3e6a64;--sky-bottom:#d6bf8a;--near:#3c6d68}
+.map-shell[data-theme="sky-archipelago"]{--sky-top:#565c94;--sky-bottom:#eabfb1;--near:#535f88}
+.map-shell[data-theme="crystal-caverns"]{--sky-top:#36416f;--sky-bottom:#83c4c1;--near:#424f83}
+.map-shell[data-theme="moonlit-gardens"]{--sky-top:#31325c;--sky-bottom:#a78ead;--near:#4d557f}
+.map-shell[data-theme="ember-citadel"]{--sky-top:#5f507e;--sky-bottom:#eca277;--near:#575579}
+.map-shell[data-world="anime-fantasy"] .world-map{border-color:#d1bad8}
+.map-shell[data-world="anime-fantasy"] .world-map:before{opacity:.29;mix-blend-mode:luminosity}
+.map-shell[data-world="anime-fantasy"] .map-sun{fill:#ffe1a7;filter:drop-shadow(0 0 20px #ffdb94)}
+.map-shell[data-world="anime-fantasy"] .map-landmarks{fill:#f4cf9b}
+.map-shell[data-world="anime-fantasy"] .map-forest{fill:#293b53}
+.map-shell[data-world="anime-fantasy"] .map-river{stroke:#c1f3dd}
+.map-shell[data-world="anime-fantasy"] .map-heading-icon{
+  background:radial-gradient(circle at 35% 25%,#736689,#343357 72%);
+  color:#fff1c8;
+}
